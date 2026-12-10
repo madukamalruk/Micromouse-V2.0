@@ -4,7 +4,7 @@
 ![Microcontroller](https://img.shields.io/badge/MCU-Arduino%20Nano-blue)
 ![Algorithm](https://img.shields.io/badge/Algorithm-Flood%20Fill-green)
 
-The official code repository for **Team MazeRiders**, a Top 5 Finalist at the **MazeMaster 2026** Micromouse competition organized by IEEE RAS Uva Wellassa University.
+The official code repository for **Team MazeRiders**, a Top 4 Finalist at the **MazeMaster 2026** Micromouse competition organized by IEEE RAS Uva Wellassa University.
 
 This project marks our transition from basic obstacle avoidance to an autonomous, intelligent maze-solving robot using the **Flood Fill Algorithm**.
 
